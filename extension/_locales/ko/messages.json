@@ -1,0 +1,6 @@
+{
+  "name": { "message": "시리얼 입력기 - 응모권 시리얼 자동 입력" },
+  "shortName": { "message": "시리얼 입력기" },
+  "description": { "message": "응모권 사진에서 시리얼을 읽어 forTUNE meets 시리얼 등록 화면에 10개씩 자동으로 채워 주는 비공식 도우미" },
+  "actionTitle": { "message": "시리얼 입력기 열기" }
+}

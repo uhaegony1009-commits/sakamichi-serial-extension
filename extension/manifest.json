@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_name__",
+  "short_name": "__MSG_shortName__",
+  "default_locale": "ko",
+  "version": "1.4.1",
+  "description": "__MSG_description__",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyxVSkPNJFAwdDazC9MgrT8YnGZLPjdd5Az9YNZgvaKmqwQflfCg4EEa9j23JUKEJ7w1N1SBX6QPUCgJr7QHOP0auovXMC9Apn2qWXWbhVG7K+0zVn9YJ1dVQLpZBUWMJVzvQyR10xcZSBA+fCcvG9nKrQ9CpMqGe0OE5Emc3kPU0/4HE9p3wnmo7ugoxDqRimxQn4PmpAm3lCw/Tkyv5GkkTVUOiaE1HztNRRBNE/d8l5dAn0mCfw5ef4nxzKIvFv4mCk1HnkzeqlSTHWdietLJ2ChVy1BG8iLX2Kzkolg6jzm2imgxL2XdvHdxrnuCXKHpJE6uzmXuKWcCwfxTgYQIDAQAB",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "scripting",
+    "nativeMessaging",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "https://ticket.fortunemeets.app/*"
+  ]
+}

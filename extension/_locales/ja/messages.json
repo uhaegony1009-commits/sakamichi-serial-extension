@@ -1,0 +1,6 @@
+{
+  "name": { "message": "シリアル入力ツール - 応募券シリアル自動入力" },
+  "shortName": { "message": "シリアル入力ツール" },
+  "description": { "message": "応募券の写真からシリアルを読み取り、forTUNE meets のシリアル登録画面に10件ずつ自動入力する非公式ツール" },
+  "actionTitle": { "message": "シリアル入力ツールを開く" }
+}
